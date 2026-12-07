@@ -13,7 +13,6 @@ set_site_information(
     sources="Drafter, Gemini, CS1 Course Materials.",
     planning= ["LLMDocumentation.pdf", "planning0.pdf", "planning1.pdf", "feedback1.pdf", "finalreflection1.pdf"],
     links=["https://github.com/chasbd-ud/construction-timesheet-tracker"]
-    style= "water"
 )
 
 hide_debug_information()
