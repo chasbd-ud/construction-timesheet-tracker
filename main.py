@@ -11,7 +11,8 @@ set_site_information(
     author="chasbd@udel.edu",
     description= "A construction site timesheet tracker that records worker hours and summarizes labor.",
     sources="Drafter, Gemini, CS1 Course Materials.",
-    planning= ["LLMDocumentation.pdf", "planning0.pdf", "planning1.pdf", "feedback1.pdf", "finalreflection1.pdf"],
+    planning= ["LLMDocumentation.pdf", "planning0.pdf", "planning1.pdf", "feedback1.pdf", "finalreflection1.pdf", "CISC106-FinalProject-VideoWalkthrough.mov"
+],
     links=["https://github.com/chasbd-ud/construction-timesheet-tracker"]
 )
 
